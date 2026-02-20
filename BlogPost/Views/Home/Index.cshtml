@@ -1,0 +1,153 @@
+﻿@model BlogPostViewModel
+
+<div class="container py-5">
+
+    <!-- HERO -->
+    <div class="row align-items-center mb-5">
+        <div class="col-md-7">
+            <h1 class="display-5 fw-bold">
+                Software That Fits Your Business
+            </h1>
+
+            <p class="lead text-muted mt-3">
+                Elipro Software Solutions designs and builds custom web
+                applications that streamline operations, improve efficiency,
+                and scale as your business grows.
+            </p>
+
+            <div class="mt-4">
+                <a href="/Home/About" class="btn btn-primary btn-lg me-2">
+                    About Us
+                </a>
+                <a href="/Home/Contact" class="btn btn-outline-secondary btn-lg">
+                    Contact Us
+                </a>
+            </div>
+        </div>
+
+        <div class="col-md-5">
+            <svg viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg">
+                <!-- Background -->
+                <rect width="500" height="300" fill="#ffffff" />
+                <!-- Main logo group -->
+                <g transform="translate(200, 70)">
+                    <!-- Letter E matching the ipro font style -->
+                    <text x="0" y="50" font-family="'Segoe UI', 'Arial', sans-serif" font-size="68" font-weight="700" fill="#0066cc" letter-spacing="2">E</text>
+                    <!-- Forward slash replacing the "l" -->
+                    <defs>
+                        <linearGradient id="slashGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" style="stop-color:#00b4d8;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#0096c7;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M 52 60 L 68 -8" stroke="url(#slashGradient)" stroke-width="10" stroke-linecap="round" />
+                    <!-- Letter i as diagonal slash with dot above, same angle as l but shorter -->
+                    <circle cx="92" cy="-8" r="6" fill="url(#slashGradient)" />
+                    <path d="M 76 60 L 88 8" stroke="url(#slashGradient)" stroke-width="10" stroke-linecap="round" />
+                    <!-- Rest of the name "pro" -->
+                    <text x="108" y="50" font-family="'Segoe UI', 'Arial', sans-serif" font-size="68" font-weight="700" fill="#0066cc" letter-spacing="2">pro</text>
+                    <!-- Tagline with brackets in accent color -->
+                    <text x="0" y="90" font-family="'Segoe UI', 'Arial', sans-serif" font-size="24" font-weight="500" letter-spacing="0.8">
+                        <tspan fill="#00b4d8">&lt;</tspan>
+                        <tspan fill="#666666"> Software Solutions </tspan>
+                        <tspan fill="#00b4d8">&gt;</tspan>
+                    </text>
+                </g>
+            </svg>
+        </div>
+
+    </div>
+
+    <!-- TRUST / VALUE -->
+    <div class="row text-center mb-5">
+        <div class="col-md-4">
+            <h4>Built for Real Businesses</h4>
+            <p class="text-muted">
+                We create software that solves actual business problems,
+                not generic one-size-fits-all products.
+            </p>
+        </div>
+
+        <div class="col-md-4">
+            <h4>Clean & Maintainable Code</h4>
+            <p class="text-muted">
+                Long-term stability matters. Our solutions are easy to
+                maintain, extend, and scale.
+            </p>
+        </div>
+
+        <div class="col-md-4">
+            <h4>End-to-End Delivery</h4>
+            <p class="text-muted">
+                From planning and development to deployment and support,
+                we handle the full lifecycle.
+            </p>
+        </div>
+    </div>
+
+    <!-- SERVICES -->
+    <div class="mb-5">
+        <h2 class="text-center mb-4">Our Services</h2>
+
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="p-4 border rounded h-100">
+                    <h5>Custom Web Applications</h5>
+                    <p class="text-muted">
+                        Tailored ASP.NET and database-driven solutions
+                        designed specifically for your workflows.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <div class="p-4 border rounded h-100">
+                    <h5>Business Automation</h5>
+                    <p class="text-muted">
+                        Replace spreadsheets and manual processes with
+                        reliable, automated systems.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <div class="p-4 border rounded h-100">
+                    <h5>Backend & Database Design</h5>
+                    <p class="text-muted">
+                        Secure, efficient data models built for performance
+                        and long-term growth.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <div class="p-4 border rounded h-100">
+                    <h5>System Modernization</h5>
+                    <p class="text-muted">
+                        Upgrade legacy systems into modern, maintainable
+                        web applications.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="bg-light rounded p-5 text-center">
+        <h3 class="mb-3">
+            Ready to Build Software That Works?
+        </h3>
+
+        <p class="text-muted mb-4">
+            Let’s discuss how we can turn your business needs into
+            a reliable software solution.
+        </p>
+
+        <a href="/Home/Contact" class="btn btn-primary btn-lg">
+            Get in Touch
+        </a>
+    </div>
+
+</div>
+
+

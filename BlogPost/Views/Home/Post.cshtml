@@ -1,0 +1,76 @@
+﻿@model BlogPostViewModel
+
+<div class="container py-5">
+
+
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+            <h1 class="card-title mb-3">@Model.BlogPost.Title</h1>
+
+            <p class="card-text fs-5">
+                @Model.BlogPost.Text
+            </p>
+        </div>
+    </div>
+
+
+    <div class="card shadow-sm mb-4">
+        <div class="card-header">
+            <h5 class="mb-0">Leave a Comment</h5>
+        </div>
+
+        <div class="card-body">
+            <form method="post" action="/home/comment">
+                <input type="hidden" name="BlogPostId" value="@Model.BlogPost.Id" />
+
+                <div class="mb-3">
+                    <label class="form-label">Your Name</label>
+                    <input type="text"
+                           class="form-control"
+                           name="Name"
+                           placeholder="Enter your name"
+                           value="@Model.CommenterName" 
+                           required/>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Comment</label>
+                    <textarea class="form-control"
+                              name="Text"
+                              rows="4"
+                              placeholder="Write your comment..." required></textarea>
+                </div>
+
+                <button type="submit"
+                        class="btn btn-primary"
+                        id="submitBtn">
+                    Submit Comment
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <h4 class="mb-3">Comments</h4>
+
+    @if (Model.BlogPost.Comments.Any())
+    {
+        foreach (var comment in Model.BlogPost.Comments)
+        {
+            <div class="card mb-3 shadow-sm">
+                <div class="card-body">
+                    <strong>@comment.Name</strong>
+                    <p class="mb-0 mt-2">@comment.Text</p>
+                    <small class="text-muted">
+                        Posted on @comment.CreatedDate.ToString("MMMM dd, yyyy")
+                    </small>
+                </div>
+            </div>
+        }
+    }
+    else
+    {
+        <p class="text-muted">No comments yet. Be the first!</p>
+    }
+
+</div>
+
